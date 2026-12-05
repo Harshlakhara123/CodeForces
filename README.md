@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 58 | 18 |
+| 60 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (3)
+- [Uncategorized](#uncategorized) (5)
 - [binary search](#binary-search) (6)
 - [bitmasks](#bitmasks) (5)
 - [brute force](#brute-force) (12)
@@ -40,6 +40,8 @@
 | 2289A | [Problem from Dolgoderevenskoye](https://codeforces.com/contest/2289/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2289/A%20-%20Problem%20from%20Dolgoderevenskoye/solution.cpp) |
 | 2289B | [Problem from Chebarkul](https://codeforces.com/contest/2289/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2289/B%20-%20Problem%20from%20Chebarkul/solution.cpp) |
 | 2289D | [Problem from Yuzhnouralsk](https://codeforces.com/contest/2289/problem/D) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2289/D%20-%20Problem%20from%20Yuzhnouralsk/solution.cpp) |
+| 2292A | [Picnic for Two](https://codeforces.com/contest/2292/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2292/A%20-%20Picnic%20for%20Two/solution.cpp) |
+| 2294A | [Domino String](https://codeforces.com/contest/2294/problem/A) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2294/A%20-%20Domino%20String/solution.cpp) |
 
 ### binary search
 
