@@ -6,13 +6,13 @@
 
 | Total Problems | Topics |
 |---|---|
-| 64 | 18 |
+| 66 | 18 |
 
 ---
 
 ## 📂 Topic-Wise Problems
 
-- [Uncategorized](#uncategorized) (8)
+- [Uncategorized](#uncategorized) (10)
 - [binary search](#binary-search) (6)
 - [bitmasks](#bitmasks) (5)
 - [brute force](#brute-force) (13)
@@ -45,6 +45,8 @@
 | 2294B | [Koshary II](https://codeforces.com/contest/2294/problem/B) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2294/B%20-%20Koshary%20II/solution.cpp) |
 | 2295C | [Tedious Problem](https://codeforces.com/contest/2295/problem/C) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2295/C%20-%20Tedious%20Problem/solution.cpp) |
 | 2295D | [Big Jumps](https://codeforces.com/contest/2295/problem/D) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2295/D%20-%20Big%20Jumps/solution.cpp) |
+| 2297C | [MEX and XOR](https://codeforces.com/contest/2297/problem/C) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2297/C%20-%20MEX%20and%20XOR/solution.cpp) |
+| 2297D1 | [Add and Protect (easy version)](https://codeforces.com/contest/2297/problem/D1) | Unrated | [C++20 (GCC 13-64)](https://github.com/Harshlakhara123/CodeForces/blob/HEAD/2297/D1%20-%20Add%20and%20Protect%20(easy%20version)/solution.cpp) |
 
 ### binary search
 
